@@ -586,7 +586,7 @@ subroutine gw_init(pbuf2d)
   call addfld ('GW_STATE_S',(/ 'lev' /), 'A','m2/s2', &
        'S variable - dry static energy')
   call addfld ('GW_STATE_Zm',(/ 'lev' /), 'A','m', &
-       'Zm variable - geopotential height')
+       'Zm variable - geopotential height above surface')
   call addfld ('GW_STATE_PS',horiz_only, 'A','Pa', &
        'PS variable - surface pressure')
   call addfld ('GW_STATE_PHIS',horiz_only, 'A','m2/s2', &
